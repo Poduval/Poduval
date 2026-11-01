@@ -1,19 +1,21 @@
-## Hi there, I'm Rakesh Poduval <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25">
+## Hi, I'm Rakesh Poduval
 
-I am seasoned data scientist passionate about unraveling the intricacies of statistics and data science challenges. My coding expertise revolves around R and SQL, with occasional forays into Python.
+Data science leader and statistician with 16+ years of turning messy data into decisions across India and Switzerland. I lead a team of 10+ data scientists building Automated Valuation Models for Swiss real-estate finance, and I'm available for consulting, training and workshops.
 
-🌱 Currently, I'm delving into advanced techniques to optimize Docker containers, specifically for R and Python-based applications such as predictive models and Shiny apps. Pursuing efficiency in containerization is a key focus in my ongoing learning journey.
+**How I can help**
+* **Stuck on a data or business challenge:** statistics, machine learning and GenAI advice from experience
+* **Want to learn:** hands-on sessions in Statistics, R Programming, Machine Learning and GenAI and AI Agents, online or in person in Kerala
+* **Talks:** conferences, institutions and events
 
-💞️ Open to collaboration, I am eager to contribute my skills to meaningful data science projects. If you're looking for a dedicated professional who adds tangible value to your team, let's connect and explore opportunities to create impactful solutions together!
+**What I work with:** `R`, `Shiny`, `Python`, `SQL`, `Docker`, `Kubernetes`, `Airflow`, and GenAI / AI agents (RAG, LangGraph, CrewAI)
 
-Here are a few things I truly enjoy:
-* Crafting interactive dashboards using `RShiny`
-* Exploring data, creating compelling visualizations, and building machine learning models
-* Seamlessly integrating `R` and `Python` into production systems
+**Selected work**
+* [resquisse](https://poduval.shinyapps.io/resquisse/): a free R Shiny app for drag-and-drop charts, no R install needed
+* AI-Powered Product Insight Generator and a Custom Multi-Agent AI Ecosystem (GenAI projects)
+* [Personal site](https://poduval.github.io)
 
-🔗 &nbsp;**I am also on:**
-<p align="left">
-<a href="https://www.linkedin.com/in/poduvalrakesh/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="poduvalrakesh" height="37" width="40" /></a>
+**Get in touch:** message me on [LinkedIn](https://www.linkedin.com/in/poduvalrakesh/) · [Docker Hub](https://hub.docker.com/u/rakeshpoduval)
+
 <!---
 Poduval/Poduval is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
