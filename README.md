@@ -1,6 +1,6 @@
 ## Hi, I'm Rakesh Poduval
 
-Data science leader and statistician with 16+ years of turning messy data into decisions across India and Switzerland. I lead a team of 10+ data scientists building Automated Valuation Models for Swiss real-estate finance, and I'm available for consulting, training and workshops.
+Data science leader and statistician with 16+ years of turning messy data into decisions across India and Switzerland. I lead a team of 10+ data scientists building Automated Valuation Models for Swiss real-estate finance, and I'm happy to help with consulting, advice, training and talks.
 
 **How I can help**
 * **Stuck on a data or business challenge:** statistics, machine learning and GenAI advice from experience
